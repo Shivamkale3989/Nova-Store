@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOVA STORE — Curated essentials</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="announcement">COMPLIMENTARY SHIPPING ON ORDERS OVER ₹2,499 ✦ THOUGHTFULLY CHOSEN</div>
+<header class="header">
+  <a class="brand" href="#"><span class="brand-mark">N</span> NOVA<span class="brand-light">STORE</span></a>
+  <nav><a href="#shop">Shop all</a><a href="#story">Our story</a><a href="#footer">Contact</a></nav>
+  <div class="head-actions"><button id="accountBtn" class="text-btn">Sign in</button><button id="cartBtn" class="cart-btn">Bag <span id="cartCount">0</span></button></div>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-copy"><p class="eyebrow">THE EVERYDAY EDIT · 2026</p><h1>Good things.<br><em>Better living.</em></h1>
+  <p class="hero-sub">A considered collection of useful, beautiful things. Discover your new everyday favourites.</p>
+  <a class="dark-cta" href="#shop">Explore the collection ↗</a><div class="hero-note">✳ CURATED WITH PURPOSE · MADE TO LAST</div></div>
+  <div class="hero-art"><img src="https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?w=1400" alt="Minimal lifestyle arrangement"><div class="hero-stamp">THE<br>NEW<br>ESSENTIALS</div></div>
+</section>
+<section class="trust"><div>✳ Thoughtful picks</div><div>◇ Quality first</div><div>↗ Easy checkout</div><div>♡ Made for you</div></section>
+<section class="shop-section" id="shop">
+  <div class="section-top"><div><p class="eyebrow">THE NOVA SELECTION</p><h2>Find your <em>favourite.</em></h2></div><p class="muted">A little something for every day.</p></div>
+  <div class="filters"><div id="filters"><button class="filter active" data-category="All">All pieces</button><button class="filter" data-category="Tech">Tech</button><button class="filter" data-category="Accessories">Accessories</button><button class="filter" data-category="Footwear">Footwear</button></div><input id="searchInput" placeholder="Search products ⌕"></div>
+  <div class="product-grid" id="productGrid"><p class="loading">
+  </p></div>
+</section>
+<section class="story" id="story"><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1200" alt="Curated store"><div><p class="eyebrow">A NOTE FROM NOVA</p><h2>Less noise.<br><em>More meaning.</em></h2><p>Useful, beautiful things for everyday life. Practical design, timeless style and thoughtful details — all in one place.</p><a href="#shop">Shop the edit ↗</a></div></section>
+<section class="newsletter"><p class="eyebrow">THE GOOD STUFF, OCCASIONALLY</p><h2>Stay in the <em>know.</em></h2><p>New finds, fresh edits and a little inspiration.</p><form id="newsletterForm"><input type="email" placeholder="Your email address" required><button>Join us ↗</button></form></section>
+</main>
+<footer id="footer"><a class="brand" href="#"><span class="brand-mark">N</span> NOVA<span class="brand-light">STORE</span></a><p>Everyday essentials, thoughtfully selected.</p>
+<small>© 2026 ALL RIGHTS RESERVED BY SHIVAM.V.KALE</small>
+</footer>>
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="cartDrawer"><div class="drawer-head"><h3>Your bag <span id="drawerCount">(0)</span></h3><button class="close" data-close>×</button></div><div id="cartItems" class="cart-items"></div><div class="cart-bottom"><div class="subtotal"><span>Subtotal</span><b id="subtotal">₹0</b></div><p>Shipping calculated at checkout.</p><button id="checkoutBtn" class="dark-cta full">Continue to checkout ↗</button></div></aside>
+<div class="modal-wrap" id="modalWrap"><div class="modal"><button class="close modal-close" data-close>×</button><div id="modalContent"></div></div></div>
+<div class="toast" id="toast"></div><script src="app.js"></script>
+</body></html>

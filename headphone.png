@@ -1,0 +1,8 @@
+// Product images
+const productImages = {
+  headphone: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600",
+  shoes: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600",
+  mobile: "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600",
+  hoodie: "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600",
+  tshirt: "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600"
+};
